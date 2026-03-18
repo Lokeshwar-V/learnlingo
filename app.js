@@ -20,6 +20,7 @@
     }
 
     window.refreshHome();
+    window.loadOpenTopics?.();
 
     if (state.notifEnabled && 'Notification' in window && Notification.permission === 'granted') {
       window.scheduleNotification();

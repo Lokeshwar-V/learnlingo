@@ -1,4 +1,4 @@
-const CACHE = 'dataquest-v2';
+const CACHE = 'dataquest-v4';
 const ASSETS = [
   './',
   'index.html',
@@ -9,6 +9,7 @@ const ASSETS = [
   'js/screens.js',
   'js/quiz.js',
   'js/notifications.js',
+  'js/topics.js',
 ];
 
 self.addEventListener('install', e => {
